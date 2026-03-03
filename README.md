@@ -2,15 +2,6 @@
 
 TaskForge is a modern Laravel 12 + Vue 3 application for task management, featuring real-time bulk CSV imports using Laravel Reverb (WebSockets).
 
-## Features
-
-- **OTP Authentication**: Secure login via email and One-Time Password.
-- **Password Setup**: Forced password setup for new users after OTP verification.
-- **Task Management**: CRUD operations with search, status/priority filters, and infinite scroll.
-- **Bulk CSV Import**: High-performance import supporting 10,000+ rows.
-- **Real-time Progress**: Live progress bars using WebSockets (Reverb).
-- **Demo Mode**: Throttled import processing to visualize progress.
-
 ---
 
 ## Setup Instructions
@@ -91,10 +82,3 @@ IMPORT_DEMO_MODE=true
 3. Use the generated sample CSV located at `storage/app/tasks_import_10k.csv` (or upload your own).
 4. Watch the real-time progress bar as the queue processes the tasks.
 5. Once completed, switch back to the **Tasks** tab to see your imported data.
-
-## Tech Stack
-- **Framework**: Laravel 12
-- **Frontend**: Vue.js 3 (Vite, Pinia)
-- **Styling**: Bootstrap 5
-- **Real-time**: Laravel Reverb + Laravel Echo
-- **Auth**: Laravel Sanctum
